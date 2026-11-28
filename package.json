@@ -3,8 +3,9 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "expo start --offline",
-    "start:clean": "expo start -c --offline",
+    "test:network": "node scripts/network-tests/run.js && node scripts/network-tests/cache.js && node scripts/network-tests/api.js",
+    "start": "node init && expo start --offline",
+    "start:clean": "node init && expo start -c --offline",
     "android": "expo run:android",
     "ios": "expo run:ios",
     "web": "expo start --web",
